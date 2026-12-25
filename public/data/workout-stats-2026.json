@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "total": 166,
+  "total": 167,
   "monthly": [
     11,
     10,
@@ -13,9 +13,9 @@
     10,
     16,
     14,
-    4
+    5
   ],
-  "latest_activity": "2026-12-20",
-  "updated_at": "2026-12-24T02:04:08.530803+00:00",
+  "latest_activity": "2026-12-24",
+  "updated_at": "2026-12-25T02:04:21.869522+00:00",
   "definition": "Every Garmin activity counts as a workout."
 }
